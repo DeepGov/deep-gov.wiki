@@ -3,5 +3,6 @@ Welcome to the deep-gov wiki!
 - https://www.reddit.com/r/politics/comments/bq008/if_youre_tired_of_politics_and_constantly_getting/
 - https://www.reddit.com/r/slatestarcodex/comments/3x1iul/take_2_superindividualhumanintelligence_already/
 - https://4usxus.com/
+- https://github.com/showcases/open-journalism
 - https://www.quora.com/What-are-the-best-apps-built-on-top-of-open-government-data
 - https://www.reddit.com/r/sunlight
