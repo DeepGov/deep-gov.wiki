@@ -14,5 +14,6 @@ Welcome to the deep-gov wiki!
 ## Tools to help clearly describe arguments
 - https://en.wikipedia.org/wiki/Argument_map
 
-## Conforming to majority
-- https://www.quora.com/What-are-some-mind-blowing-facts-about-social-psychology/answer/Leo-Polovets?srid=587z
+## Cognitive psychology
+- [Conforming to majority](https://www.quora.com/What-are-some-mind-blowing-facts-about-social-psychology/answer/Leo-Polovets?srid=587z)
+- https://www.quora.com/What-are-some-mind-blowing-facts-about-social-psychology/answer/Calvin-Huang?srid=587z
